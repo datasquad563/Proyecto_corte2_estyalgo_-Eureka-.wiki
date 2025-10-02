@@ -1,7 +1,6 @@
 ## 4. Aplicación práctica del algoritmo
 
 ### Ejemplo de entrada (usuario)
-```text
 Tipo de vehículo: Sedán  
 Combustible: Gasolina  
 Consumo: 11 km/L  
