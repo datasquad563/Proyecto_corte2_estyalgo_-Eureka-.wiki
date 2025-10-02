@@ -9,6 +9,9 @@ Maletero: 350 L
 Pesos (atributos: [consumo, precio, maletero]): [0.6, 2.5, 1.6]  
 k = 2
 
+<img width="621" height="690" alt="image" src="https://github.com/user-attachments/assets/90294d13-06eb-4d34-b9e1-61e0db708f7d" />
+
+
 ## Proceso interno (flujo de K-NN)
 
 ### 1. Filtrado inicial (O(n))
@@ -50,3 +53,19 @@ para reflejar la importancia relativa de cada atributo.
 | Ordenamiento             | O(k · log k)         |
 
 **Resultado total (sumando pasos):**
+
+O(n) + O(m·d) + O(m·d) + O(m·d) + O(m·d + m·log k) + O(k·log k)
+
+---
+
+### Simplificaciones útiles
+- **Caso general:** `O(n) + O(m·d) + O(m·log k)`  
+- **Caso específico (dataset con 15 autos):** `O(15) ≈ O(1)` — prácticamente constante en este POC.  
+
+> A medida que la base de datos escala, la porción dominante crece de forma aproximadamente lineal/logarítmica según la implementación de búsqueda de vecinos.
+
+---
+
+## Salidas (ejemplo del sistema Eureka)
+El sistema recomienda los vehículos más similares a las preferencias del usuario.
+
