@@ -5,6 +5,7 @@ Este proyecto fue desarrollado por:
 - **Luis Felipe Cuellar Santamaría**
 - **Carlos David Ramos Chaparro**
 - **Samuel Granados Pizarro**
+- **Juan Pablo Mora Silva**
 
 Las contribuciones son bienvenidas 🎉.
 
