@@ -1,5 +1,3 @@
-# 📘 Recomendador de Vehículos con k-NN (Similitud del Coseno)
-
 ## 1. Contexto del algoritmo  
 
 **Nombre del algoritmo:**  
