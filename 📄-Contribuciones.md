@@ -1,3 +1,11 @@
+## 👥 Integrantes del proyecto
+
+Este proyecto fue desarrollado por:
+
+- **Luis Felipe Cuellar Santamaría**
+- **Carlos David Ramos Chaparro**
+- **Samuel Granados Pizarro**
+
 Las contribuciones son bienvenidas 🎉.
 
 1. Haz un **fork** del repositorio.
