@@ -1,1 +1,3 @@
-Welcome to the Proyecto_corte2_estyalgo_-Eureka- wiki!
+Bienvenido a la wiki de Eureka (Proyecto de la materia de Estructura de Datos y Algoritmos) !
+
+
