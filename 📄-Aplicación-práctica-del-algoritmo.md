@@ -1,4 +1,3 @@
-## 4. Aplicación práctica del algoritmo
 
 ### Ejemplo de entrada (usuario)
 Tipo de vehículo: Sedán  
