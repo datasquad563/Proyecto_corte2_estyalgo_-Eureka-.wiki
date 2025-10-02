@@ -1,5 +1,5 @@
 
-### Ejemplo de entrada (usuario)
+## Ejemplo de entrada (usuario)
 Tipo de vehículo: Sedán  
 Combustible: Gasolina  
 Consumo: 11 km/L  
